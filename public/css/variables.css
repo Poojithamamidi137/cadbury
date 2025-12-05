@@ -1,0 +1,13 @@
+:root {
+    --cadbury-purple: #6b2d5c;
+    --cadbury-gold: #d4af37;
+    --cadbury-dark: #1a1a1a;
+    --cadbury-light: #f5f5f5;
+    --primary-color: #6b2d5c;
+    --secondary-color: #d4af37;
+    --text-dark: #333333;
+    --text-light: #ffffff;
+    --bg-light: #f9f9f9;
+    --border-radius: 12px;
+    --transition: all 0.3s ease;
+}

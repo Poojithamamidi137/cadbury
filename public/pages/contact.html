@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Cadbury</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="../index.html">
+                <span class="cadbury-logo">🍫 CADBURY</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+                    <li class="nav-item"><a class="nav-link" href="cart.html">🛒 Cart <span class="badge bg-danger ms-1" id="cartCount"></span></a></li>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background: linear-gradient(135deg, var(--cadbury-purple) 0%, #8b4a8f 100%); color: white; padding: 60px 0;">
+        <div class="container">
+            <h1 style="color: var(--cadbury-gold); font-size: 2.5rem; font-weight: 700;">Contact Us</h1>
+            <p style="font-size: 1.1rem; color: #e8d5e8;">We'd love to hear from you! Get in touch with us.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Contact Form -->
+                <div class="col-lg-6">
+                    <h2 style="color: var(--cadbury-purple); font-weight: 700; margin-bottom: 30px;">Send us a Message</h2>
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <label for="name" class="form-label" style="color: var(--cadbury-purple); font-weight: 600;">Full Name</label>
+                            <input type="text" class="form-control" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label" style="color: var(--cadbury-purple); font-weight: 600;">Email Address</label>
+                            <input type="email" class="form-control" id="email" placeholder="your@email.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="phone" class="form-label" style="color: var(--cadbury-purple); font-weight: 600;">Phone Number</label>
+                            <input type="tel" class="form-control" id="phone" placeholder="+1 (555) 000-0000">
+                        </div>
+                        <div class="mb-3">
+                            <label for="subject" class="form-label" style="color: var(--cadbury-purple); font-weight: 600;">Subject</label>
+                            <select class="form-select" id="subject" required>
+                                <option value="">Select Subject</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="products">Products Question</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="partnership">Partnership</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label" style="color: var(--cadbury-purple); font-weight: 600;">Message</label>
+                            <textarea class="form-control" id="message" rows="5" placeholder="Your message here..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg" style="background-color: var(--cadbury-gold); border-color: var(--cadbury-gold); color: var(--cadbury-purple); font-weight: 600;">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="col-lg-6">
+                    <h2 style="color: var(--cadbury-purple); font-weight: 700; margin-bottom: 30px;">Contact Information</h2>
+                    
+                    <div class="contact-info-item mb-4">
+                        <h5 style="color: var(--cadbury-purple); font-weight: 700;">📍 Address</h5>
+                        <p>
+                            Cadbury Global Headquarters<br>
+                            Birmingham, UK<br>
+                            United Kingdom
+                        </p>
+                    </div>
+
+                    <div class="contact-info-item mb-4">
+                        <h5 style="color: var(--cadbury-purple); font-weight: 700;">📞 Phone</h5>
+                        <p>
+                            Global: +44 (0) 1214 588888<br>
+                            Customer Service: 1-800-CADBURY<br>
+                            Available: Monday - Friday, 9am - 6pm
+                        </p>
+                    </div>
+
+                    <div class="contact-info-item mb-4">
+                        <h5 style="color: var(--cadbury-purple); font-weight: 700;">✉️ Email</h5>
+                        <p>
+                            General: info@cadbury.com<br>
+                            Support: support@cadbury.com<br>
+                            Partnership: partnerships@cadbury.com
+                        </p>
+                    </div>
+
+                    <div class="contact-info-item mb-4">
+                        <h5 style="color: var(--cadbury-purple); font-weight: 700;">🌐 Follow Us</h5>
+                        <p>
+                            Facebook: @CadburyOfficial<br>
+                            Instagram: @CadburyGlobal<br>
+                            Twitter: @CadburyGlobal
+                        </p>
+                    </div>
+
+                    <div class="contact-info-item" style="background: var(--bg-light); padding: 20px; border-radius: var(--border-radius);">
+                        <h5 style="color: var(--cadbury-purple); font-weight: 700;">⏰ Business Hours</h5>
+                        <p style="margin: 0;">
+                            Monday - Friday: 9:00 AM - 6:00 PM<br>
+                            Saturday: 10:00 AM - 4:00 PM<br>
+                            Sunday: Closed<br>
+                            <small>(Times are GMT)</small>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section (Optional) -->
+    <section class="py-5" style="background-color: var(--bg-light);">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Our Locations</h2>
+            <div class="row g-4">
+                <div class="col-md-4 text-center">
+                    <div class="why-card">
+                        <h5 style="color: var(--cadbury-purple); font-weight: 700;">🏢 Europe</h5>
+                        <p>Birmingham, United Kingdom</p>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center">
+                    <div class="why-card">
+                        <h5 style="color: var(--cadbury-purple); font-weight: 700;">🏢 Asia</h5>
+                        <p>New Delhi, India</p>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center">
+                    <div class="why-card">
+                        <h5 style="color: var(--cadbury-purple); font-weight: 700;">🏢 Americas</h5>
+                        <p>New Jersey, USA</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Cadbury</h5>
+                    <p>Making moments sweeter since 1824</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-light">About Us</a></li>
+                        <li><a href="products.html" class="text-light">Products</a></li>
+                        <li><a href="contact.html" class="text-light">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Follow Us</h5>
+                    <p>Facebook | Twitter | Instagram</p>
+                </div>
+            </div>
+            <hr>
+            <p class="text-center mb-0">&copy; 2025 Cadbury. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <style>
+        .contact-info-item {
+            padding: 20px;
+            background: var(--bg-light);
+            border-radius: var(--border-radius);
+            transition: var(--transition);
+        }
+
+        .contact-info-item:hover {
+            background: white;
+            box-shadow: 0 8px 20px rgba(107, 45, 92, 0.15);
+        }
+
+        .form-control, .form-select {
+            border-color: #ddd;
+            transition: var(--transition);
+        }
+
+        .form-control:focus, .form-select:focus {
+            border-color: var(--cadbury-purple);
+            box-shadow: 0 0 0 0.2rem rgba(107, 45, 92, 0.25);
+        }
+    </style>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+        // Form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you soon.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
+
+    <footer class="text-center mt-5">
+        <p>&copy; 2023 Brand. All rights reserved.</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

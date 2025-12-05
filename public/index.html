@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadbury - Taste the Magic</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <span class="cadbury-logo">🍫 CADBURY</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pages/products.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pages/about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pages/contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pages/cart.html">🛒 Cart <span class="badge bg-danger ms-1" id="cartCount"></span></a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container h-100 d-flex align-items-center">
+            <div class="row w-100">
+                <div class="col-lg-6 d-flex flex-column justify-content-center">
+                    <h1 class="hero-title">Taste the Magic</h1>
+                    <p class="hero-subtitle">Experience the sweetness of happiness since 1824</p>
+                    <p class="hero-description">Cadbury - Where every moment is sweeter with our premium chocolates and confectioneries.</p>
+                    <div class="hero-buttons">
+                        <a href="pages/products.html" class="btn btn-primary btn-lg">Explore Products</a>
+                        <a href="pages/about.html" class="btn btn-outline-light btn-lg">Learn More</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="assets/images/hero/hero.jpg" alt="Cadbury Chocolate" class="hero-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="featured-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Our Featured Collections</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="product-card">
+                        <img src="assets/images/products/classic.jpg" alt="Dairy Milk" class="product-img">
+                        <h5 class="product-name mt-3">Dairy Milk</h5>
+                        <p class="product-desc">Pure milk chocolate goodness</p>
+                        <a href="pages/products.html" class="btn btn-sm btn-primary">View Collection</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="product-card">
+                        <img src="assets/images/products/5-star.jpg" alt="5 Star" class="product-img">
+                        <h5 class="product-name mt-3">5 Star</h5>
+                        <p class="product-desc">Caramel and chocolate harmony</p>
+                        <a href="pages/products.html" class="btn btn-sm btn-primary">View Collection</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="product-card">
+                        <img src="assets/images/products/oreo.jpg" alt="Oreo" class="product-img">
+                        <h5 class="product-name mt-3">Oreo</h5>
+                        <p class="product-desc">Classic cookies and cream</p>
+                        <a href="pages/products.html" class="btn btn-sm btn-primary">View Collection</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Cadbury -->
+    <section class="why-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Why Choose Cadbury?</h2>
+            <div class="row g-4">
+                <div class="col-md-3 text-center">
+                    <div class="why-card">
+                        <div class="why-icon">🌟</div>
+                        <h5>Premium Quality</h5>
+                        <p>100+ years of excellence</p>
+                    </div>
+                </div>
+                <div class="col-md-3 text-center">
+                    <div class="why-card">
+                        <div class="why-icon">🎁</div>
+                        <h5>Wide Variety</h5>
+                        <p>Something for everyone</p>
+                    </div>
+                </div>
+                <div class="col-md-3 text-center">
+                    <div class="why-card">
+                        <div class="why-icon">✅</div>
+                        <h5>Trusted Brand</h5>
+                        <p>Loved worldwide</p>
+                    </div>
+                </div>
+                <div class="col-md-3 text-center">
+                    <div class="why-card">
+                        <div class="why-icon">💚</div>
+                        <h5>Sustainable</h5>
+                        <p>Ethical sourcing</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Cadbury</h5>
+                    <p>Making moments sweeter since 1824</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="pages/about.html" class="text-light">About Us</a></li>
+                        <li><a href="pages/products.html" class="text-light">Products</a></li>
+                        <li><a href="pages/contact.html" class="text-light">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Follow Us</h5>
+                    <p>Facebook | Twitter | Instagram</p>
+                </div>
+            </div>
+            <hr>
+            <p class="text-center mb-0">&copy; 2025 Cadbury. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Cadbury</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="../index.html">
+                <span class="cadbury-logo">🍫 CADBURY</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="cart.html">🛒 Cart <span class="badge bg-danger ms-1" id="cartCount"></span></a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background: linear-gradient(135deg, var(--cadbury-purple) 0%, #8b4a8f 100%); color: white; padding: 60px 0;">
+        <div class="container">
+            <h1 style="color: var(--cadbury-gold); font-size: 2.5rem; font-weight: 700;">Shopping Cart</h1>
+            <p style="font-size: 1.1rem; color: #e8d5e8;">Review and manage your items</p>
+        </div>
+    </section>
+
+    <!-- Cart Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Cart Items -->
+                <div class="col-lg-8">
+                    <div class="card" style="border: 1px solid #ddd; border-radius: var(--border-radius);">
+                        <div class="card-body">
+                            <h5 class="card-title" style="color: var(--cadbury-purple); font-weight: 700;">Cart Items</h5>
+                            <div id="cartItems">
+                                <p class="text-center text-muted py-5">Your cart is empty. <a href="products.html" style="color: var(--cadbury-purple); font-weight: 600;">Continue Shopping</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cart Summary -->
+                <div class="col-lg-4">
+                    <div class="card" style="border: 1px solid #ddd; border-radius: var(--border-radius); background-color: var(--bg-light);">
+                        <div class="card-body">
+                            <h5 class="card-title" style="color: var(--cadbury-purple); font-weight: 700;">Order Summary</h5>
+                            
+                            <div class="d-flex justify-content-between mb-2">
+                                <span>Subtotal:</span>
+                                <span id="subtotal">₹0</span>
+                            </div>
+                            
+                            <div class="d-flex justify-content-between mb-2">
+                                <span>Shipping:</span>
+                                <span id="shipping">₹50</span>
+                            </div>
+                            
+                            <div class="d-flex justify-content-between mb-3">
+                                <span>Tax (10%):</span>
+                                <span id="tax">₹0</span>
+                            </div>
+                            
+                            <hr>
+                            
+                            <div class="d-flex justify-content-between mb-3" style="font-size: 1.2rem; font-weight: 700; color: var(--cadbury-purple);">
+                                <span>Total:</span>
+                                <span id="total">₹0</span>
+                            </div>
+                            
+                            <button class="btn btn-primary w-100 mb-2" id="checkoutBtn" style="background-color: var(--cadbury-gold); border-color: var(--cadbury-gold); color: var(--cadbury-purple); font-weight: 600;">Proceed to Checkout</button>
+                            <a href="products.html" class="btn btn-outline-primary w-100">Continue Shopping</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Cadbury</h5>
+                    <p>Making moments sweeter since 1824</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-light">About Us</a></li>
+                        <li><a href="products.html" class="text-light">Products</a></li>
+                        <li><a href="contact.html" class="text-light">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Follow Us</h5>
+                    <p>Facebook | Twitter | Instagram</p>
+                </div>
+            </div>
+            <hr>
+            <p class="text-center mb-0">&copy; 2025 Cadbury. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <style>
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+            background: white;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            transition: var(--transition);
+        }
+
+        .cart-item:hover {
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .item-details {
+            flex: 1;
+        }
+
+        .item-name {
+            font-weight: 700;
+            color: var(--cadbury-purple);
+            margin-bottom: 5px;
+        }
+
+        .item-price {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .quantity-control {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .quantity-control button {
+            width: 30px;
+            height: 30px;
+            padding: 0;
+            font-size: 0.9rem;
+        }
+
+        .quantity-control input {
+            width: 50px;
+            height: 30px;
+            text-align: center;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+
+        .item-total {
+            font-weight: 700;
+            color: var(--cadbury-purple);
+            min-width: 80px;
+            text-align: right;
+            margin-right: 10px;
+        }
+
+        .remove-btn {
+            background: #dc3545;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .remove-btn:hover {
+            background: #c82333;
+        }
+    </style>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Cart management
+        class ShoppingCart {
+            constructor() {
+                this.items = this.loadCart();
+                this.render();
+            }
+
+            loadCart() {
+                const saved = localStorage.getItem('cadburyCart');
+                return saved ? JSON.parse(saved) : [];
+            }
+
+            saveCart() {
+                localStorage.setItem('cadburyCart', JSON.stringify(this.items));
+            }
+
+            addItem(product) {
+                const existing = this.items.find(item => item.id === product.id);
+                if (existing) {
+                    existing.quantity += product.quantity;
+                } else {
+                    this.items.push(product);
+                }
+                this.saveCart();
+                this.updateCartCount();
+            }
+
+            removeItem(productId) {
+                this.items = this.items.filter(item => item.id !== productId);
+                this.saveCart();
+                this.render();
+                this.updateCartCount();
+            }
+
+            updateQuantity(productId, quantity) {
+                const item = this.items.find(item => item.id === productId);
+                if (item) {
+                    item.quantity = parseInt(quantity);
+                    if (item.quantity <= 0) {
+                        this.removeItem(productId);
+                    } else {
+                        this.saveCart();
+                        this.render();
+                        this.updateCartCount();
+                    }
+                }
+            }
+
+            updateCartCount() {
+                const totalItems = this.items.reduce((sum, item) => sum + item.quantity, 0);
+                const cartCounts = document.querySelectorAll('#cartCount');
+                cartCounts.forEach(count => count.textContent = totalItems);
+            }
+
+            calculateTotals() {
+                const subtotal = this.items.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+                const shipping = subtotal > 0 ? 50 : 0;
+                const tax = subtotal * 0.10;
+                const total = subtotal + shipping + tax;
+                return { subtotal, shipping, tax, total };
+            }
+
+            render() {
+                const cartItemsDiv = document.getElementById('cartItems');
+                
+                if (this.items.length === 0) {
+                    cartItemsDiv.innerHTML = '<p class="text-center text-muted py-5">Your cart is empty. <a href="products.html" style="color: var(--cadbury-purple); font-weight: 600;">Continue Shopping</a></p>';
+                } else {
+                    cartItemsDiv.innerHTML = this.items.map(item => `
+                        <div class="cart-item">
+                            <div class="item-details">
+                                <div class="item-name">${item.name}</div>
+                                <div class="item-price">₹${item.price} each</div>
+                            </div>
+                            <div class="quantity-control">
+                                <button onclick="cart.updateQuantity('${item.id}', ${Math.max(1, item.quantity - 1)})">-</button>
+                                <input type="number" value="${item.quantity}" min="1" onchange="cart.updateQuantity('${item.id}', this.value)">
+                                <button onclick="cart.updateQuantity('${item.id}', ${item.quantity + 1})">+</button>
+                            </div>
+                            <div class="item-total">₹${item.price * item.quantity}</div>
+                            <button class="remove-btn" onclick="cart.removeItem('${item.id}')">Remove</button>
+                        </div>
+                    `).join('');
+                }
+
+                this.updateSummary();
+            }
+
+            updateSummary() {
+                const { subtotal, shipping, tax, total } = this.calculateTotals();
+                document.getElementById('subtotal').textContent = `₹${subtotal}`;
+                document.getElementById('shipping').textContent = `₹${shipping}`;
+                document.getElementById('tax').textContent = `₹${tax.toFixed(0)}`;
+                document.getElementById('total').textContent = `₹${total.toFixed(0)}`;
+            }
+        }
+
+        // Initialize cart
+        const cart = new ShoppingCart();
+
+        // Checkout button
+        document.getElementById('checkoutBtn').addEventListener('click', function() {
+            if (cart.items.length === 0) {
+                alert('Your cart is empty!');
+            } else {
+                alert('Thank you for your order! This is a demo, so payment processing is not active.');
+                cart.items = [];
+                cart.saveCart();
+                cart.render();
+                cart.updateCartCount();
+            }
+        });
+    </script>
+</body>
+</html>

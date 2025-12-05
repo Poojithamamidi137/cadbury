@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Cadbury</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="../index.html">
+                <span class="cadbury-logo">🍫 CADBURY</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="products.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link" href="cart.html">🛒 Cart <span class="badge bg-danger ms-1" id="cartCount"></span></a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background: linear-gradient(135deg, var(--cadbury-purple) 0%, #8b4a8f 100%); color: white; padding: 60px 0;">
+        <div class="container">
+            <h1 style="color: var(--cadbury-gold); font-size: 2.5rem; font-weight: 700;">Our Products</h1>
+            <p style="font-size: 1.1rem; color: #e8d5e8;">Explore our delicious range of chocolates and confectioneries</p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section py-4 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <button class="btn btn-sm btn-primary me-2 mb-2 filter-btn" data-filter="all">All Products</button>
+                    <button class="btn btn-sm btn-outline-primary me-2 mb-2 filter-btn" data-filter="chocolate">Chocolate</button>
+                    <button class="btn btn-sm btn-outline-primary me-2 mb-2 filter-btn" data-filter="candy">Candy</button>
+                    <button class="btn btn-sm btn-outline-primary me-2 mb-2 filter-btn" data-filter="gift">Gift Sets</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-section py-5">
+        <div class="container">
+            <div class="row g-4" id="productsGrid">
+                <!-- Chocolate Products -->
+                <div class="col-lg-3 col-md-6 product-item" data-category="chocolate">
+                    <div class="product-card">
+                        <img src="../assets/images/products/classic.jpg" alt="Dairy Milk Classic" class="product-img">
+                        <div class="product-info">
+                            <h5 class="product-name">Dairy Milk Classic</h5>
+                            <p class="product-desc">Pure milk chocolate with creamy texture</p>
+                                <p class="product-price" data-price="85">₹85</p>
+                            <button class="btn btn-sm btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 product-item" data-category="chocolate">
+                    <div class="product-card">
+                        <img src="../assets/images/products/silk.jpg" alt="Dairy Milk Silk" class="product-img">
+                        <div class="product-info">
+                            <h5 class="product-name">Dairy Milk Silk</h5>
+                            <p class="product-desc">Silky smooth luxury chocolate</p>
+                                <p class="product-price" data-price="150">₹150</p>
+                            <button class="btn btn-sm btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 product-item" data-category="chocolate">
+                    <div class="product-card">
+                        <img src="../assets/images/products/5-star.jpg" alt="5 Star" class="product-img">
+                        <div class="product-info">
+                            <h5 class="product-name">5 Star</h5>
+                            <p class="product-desc">Caramel crunch in chocolate</p>
+                                <p class="product-price" data-price="75">₹75</p>
+                            <button class="btn btn-sm btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 product-item" data-category="chocolate">
+                    <div class="product-card">
+                        <img src="../assets/images/products/oreo.jpg" alt="Oreo" class="product-img">
+                        <div class="product-info">
+                            <h5 class="product-name">Oreo</h5>
+                            <p class="product-desc">Classic cookies and cream delight</p>
+                                <p class="product-price" data-price="180">₹180</p>
+                            <button class="btn btn-sm btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Candy Products -->
+                <div class="col-lg-3 col-md-6 product-item" data-category="candy">
+                    <div class="product-card">
+                        <img src="../assets/images/products/gems.jpg" alt="Gems" class="product-img">
+                        <div class="product-info">
+                            <h5 class="product-name">Cadbury Gems</h5>
+                            <p class="product-desc">Colorful chocolate gems</p>
+                                <p class="product-price" data-price="55">₹55</p>
+                            <button class="btn btn-sm btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 product-item" data-category="candy">
+                    <div class="product-card">
+                        <img src="../assets/images/products/celebrtions.jpg" alt="Celebrations" class="product-img">
+                        <div class="product-info">
+                            <h5 class="product-name">Celebrations</h5>
+                            <p class="product-desc">Assorted chocolates mix</p>
+                                <p class="product-price" data-price="299">₹299</p>
+                            <button class="btn btn-sm btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 product-item" data-category="candy">
+                    <div class="product-card">
+                        <img src="../assets/images/products/eclairs.jpg" alt="Eclairs" class="product-img">
+                        <div class="product-info">
+                            <h5 class="product-name">Eclairs</h5>
+                            <p class="product-desc">Toffee and chocolate blend</p>
+                                <p class="product-price" data-price="65">₹65</p>
+                            <button class="btn btn-sm btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 product-item" data-category="candy">
+                    <div class="product-card">
+                        <img src="../assets/images/products/bournvita.jpg" alt="Bournvita" class="product-img">
+                        <div class="product-info">
+                            <h5 class="product-name">Bournvita</h5>
+                            <p class="product-desc">Chocolate malt drink mix</p>
+                                <p class="product-price" data-price="125">₹125</p>
+                            <button class="btn btn-sm btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gift Sets -->
+                <div class="col-lg-3 col-md-6 product-item" data-category="gift">
+                    <div class="product-card">
+                        <img src="../assets/images/products/premium gift box.jpg" alt="Premium Gift Box" class="product-img">
+                        <div class="product-info">
+                            <h5 class="product-name">Premium Gift Box</h5>
+                            <p class="product-desc">Assorted luxury chocolates</p>
+                                <p class="product-price" data-price="850">₹850</p>
+                            <button class="btn btn-sm btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 product-item" data-category="gift">
+                    <div class="product-card">
+                        <img src="../assets/images/products/family pack.jpg" alt="Family Pack" class="product-img">
+                        <div class="product-info">
+                            <h5 class="product-name">Family Pack</h5>
+                            <p class="product-desc">Variety chocolate assortment</p>
+                                <p class="product-price" data-price="599">₹599</p>
+                            <button class="btn btn-sm btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 product-item" data-category="gift">
+                    <div class="product-card">
+                        <img src="../assets/images/products/festival special.jpg" alt="Festival Special" class="product-img">
+                        <div class="product-info">
+                            <h5 class="product-name">Festival Special</h5>
+                            <p class="product-desc">Limited edition celebration pack</p>
+                                <p class="product-price" data-price="999">₹999</p>
+                            <button class="btn btn-sm btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 product-item" data-category="gift">
+                    <div class="product-card">
+                        <img src="../assets/images/products/deluxe cadbury.jpg" alt="Deluxe Collection" class="product-img">
+                        <div class="product-info">
+                            <h5 class="product-name">Deluxe Collection</h5>
+                            <p class="product-desc">Premium curated selection</p>
+                                <p class="product-price" data-price="1299">₹1299</p>
+                            <button class="btn btn-sm btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Cadbury</h5>
+                    <p>Making moments sweeter since 1824</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-light">About Us</a></li>
+                        <li><a href="products.html" class="text-light">Products</a></li>
+                        <li><a href="contact.html" class="text-light">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Follow Us</h5>
+                    <p>Facebook | Twitter | Instagram</p>
+                </div>
+            </div>
+            <hr>
+            <p class="text-center mb-0">&copy; 2025 Cadbury. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+        // Product filter functionality
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const filterValue = this.getAttribute('data-filter');
+                
+                // Update active button
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('btn-primary'));
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.add('btn-outline-primary'));
+                this.classList.remove('btn-outline-primary');
+                this.classList.add('btn-primary');
+                
+                // Filter products
+                document.querySelectorAll('.product-item').forEach(item => {
+                    if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
